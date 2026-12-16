@@ -1,6 +1,6 @@
 /* =========================================
-   UÑAS PAZ - VERSION 3
-   JAVASCRIPT
+   NAILS PAZ - JAVASCRIPT GENERAL
+   (el formulario, menú y promociones viven en app.js)
 ========================================= */
 
 
@@ -183,158 +183,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     /* =====================================
-       TESTIMONIAL SLIDER
-    ===================================== */
-
-    const track =
-        document.getElementById("testimonialTrack");
-
-    const testimonials =
-        document.querySelectorAll(".testimonial");
-
-    const prev =
-        document.getElementById("prevTestimonial");
-
-    const next =
-        document.getElementById("nextTestimonial");
-
-    let currentSlide = 0;
-
-
-    function showSlide(index) {
-
-        if (index < 0) {
-
-            currentSlide =
-                testimonials.length - 1;
-
-        } else if (index >= testimonials.length) {
-
-            currentSlide = 0;
-
-        } else {
-
-            currentSlide = index;
-
-        }
-
-        track.style.transform =
-            `translateX(-${currentSlide * 100}%)`;
-
-    }
-
-
-    next.addEventListener("click", () => {
-
-        showSlide(currentSlide + 1);
-
-    });
-
-
-    prev.addEventListener("click", () => {
-
-        showSlide(currentSlide - 1);
-
-    });
-
-
-    /* Cambio automático */
-
-    setInterval(() => {
-
-        showSlide(currentSlide + 1);
-
-    }, 6000);
-
-
-    /* =====================================
-       FORMULARIO DE CITA
-    ===================================== */
-
-    const form =
-        document.getElementById("appointmentForm");
-
-
-    form.addEventListener("submit", event => {
-
-        event.preventDefault();
-
-
-        const name =
-            document.getElementById("name").value;
-
-        const phone =
-            document.getElementById("phone").value;
-
-        const date =
-            document.getElementById("date").value;
-
-        const service =
-            document.getElementById("service").value;
-
-        const message =
-            document.getElementById("message").value;
-
-
-        /*
-         * IMPORTANTE:
-         *
-         * Cambia este número por el WhatsApp
-         * real de Uñas Paz.
-         *
-         * Formato:
-         *
-         * 52 + código de país + número
-         *
-         * Ejemplo:
-         * 521XXXXXXXXXX
-         */
-
-        const whatsapp =
-            "52XXXXXXXXXX";
-
-
-        const text =
-
-`Hola, Uñas Paz 🌸
-
-Quiero solicitar una cita.
-
-👤 Nombre: ${name}
-
-📱 Teléfono: ${phone}
-
-📅 Fecha: ${date}
-
-💅 Servicio: ${service}
-
-💬 Mensaje:
-${message || "Sin mensaje adicional."}`;
-
-
-        const url =
-            `https://wa.me/${whatsapp}?text=${encodeURIComponent(text)}`;
-
-
-        window.open(url, "_blank");
-
-    });
-
-
-    /* =====================================
-       FECHA MÍNIMA
-    ===================================== */
-
-    const dateInput =
-        document.getElementById("date");
-
-    const today =
-        new Date().toISOString().split("T")[0];
-
-    dateInput.min = today;
-
-
-    /* =====================================
        BACK TO TOP
     ===================================== */
 
@@ -377,21 +225,6 @@ ${message || "Sin mensaje adicional."}`;
     document.getElementById("year")
         .textContent =
         new Date().getFullYear();
-
-
-    /* =====================================
-       PREVENIR FECHAS PASADAS
-    ===================================== */
-
-    dateInput.addEventListener("change", () => {
-
-        if (dateInput.value < today) {
-
-            dateInput.value = today;
-
-        }
-
-    });
 
 
 });

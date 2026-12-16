@@ -1416,122 +1416,6 @@ img {
 
 
 /* =========================================
-   TESTIMONIALS
-========================================= */
-
-.testimonials {
-
-    overflow: hidden;
-}
-
-.testimonial-slider {
-
-    position: relative;
-
-    max-width: 850px;
-
-    margin: auto;
-}
-
-.testimonial-track {
-
-    display: flex;
-
-    overflow: hidden;
-}
-
-.testimonial {
-
-    min-width: 100%;
-
-    padding: 50px;
-
-    text-align: center;
-
-    background: white;
-
-    border-radius: 30px;
-
-    box-shadow: var(--shadow);
-
-    transition: transform .4s ease;
-}
-
-.stars {
-
-    color: #d99ab0;
-
-    letter-spacing: 5px;
-
-    margin-bottom: 25px;
-}
-
-.testimonial p {
-
-    max-width: 650px;
-
-    margin: auto auto 25px;
-
-    font-family: var(--serif);
-
-    font-size: 24px;
-
-    line-height: 1.6;
-}
-
-.testimonial strong {
-
-    display: block;
-
-    font-size: 13px;
-}
-
-.testimonial span {
-
-    font-size: 11px;
-
-    color: var(--gray);
-}
-
-.slider-button {
-
-    position: absolute;
-
-    top: 50%;
-
-    transform: translateY(-50%);
-
-    width: 45px;
-    height: 45px;
-
-    border-radius: 50%;
-
-    background: white;
-
-    box-shadow: var(--shadow);
-
-    z-index: 5;
-
-    color: var(--dark);
-}
-
-.slider-button:hover {
-
-    background: var(--dark);
-
-    color: white;
-}
-
-.slider-button.prev {
-    left: -25px;
-}
-
-.slider-button.next {
-    right: -25px;
-}
-
-
-/* =========================================
    SCHEDULE
 ========================================= */
 
@@ -2028,57 +1912,6 @@ img {
 
 
 /* =========================================
-   FLOATING WHATSAPP
-========================================= */
-
-.floating-whatsapp {
-
-    position: fixed;
-
-    right: 25px;
-    bottom: 25px;
-
-    z-index: 900;
-
-    display: flex;
-
-    align-items: center;
-
-    gap: 10px;
-
-    padding: 13px 18px;
-
-    border-radius: 50px;
-
-    color: white;
-
-    background: #25d366;
-
-    box-shadow:
-        0 12px 30px rgba(37,211,102,.25);
-
-    font-size: 12px;
-
-    font-weight: 700;
-
-    transition: .3s ease;
-}
-
-.floating-whatsapp:hover {
-
-    transform: translateY(-5px);
-
-    box-shadow:
-        0 18px 35px rgba(37,211,102,.35);
-}
-
-.floating-whatsapp i {
-
-    font-size: 19px;
-}
-
-
-/* =========================================
    BACK TOP
 ========================================= */
 
@@ -2363,21 +2196,6 @@ img {
     .appointment-form {
 
         padding: 25px;
-    }
-
-    .testimonial {
-
-        padding: 35px 22px;
-    }
-
-    .testimonial p {
-
-        font-size: 20px;
-    }
-
-    .slider-button {
-
-        display: none;
     }
 
     .footer-grid {

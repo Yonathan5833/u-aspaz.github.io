@@ -9,3 +9,4 @@
 | `app.js` | Dibuja el menú, las promociones y la información de contacto, y lleva los botones de reserva a Volvify |
 | `extras.css` | Estilos del menú, reservas, pedidos y chatbot |
 | `chatbot.js` | Chatbot (modo básico sin servidor, o IA si configuras `apiUrl`) |
+| `img/` | Fotos de la página: foto de inicio (`hero-unas-rojas.jpg`) y logo (`logo-paz-hernandez.webp`) |
